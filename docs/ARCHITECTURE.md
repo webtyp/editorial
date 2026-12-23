@@ -58,7 +58,7 @@ Este módulo sigue la arquitectura CRUD por declaración.
 package main
 
 import (
-	"github.com/veltylabs/editorial"
+	"webtyp.com/editorial"
 	"github.com/webtyp/orm"
 	"github.com/webtyp/storage/sqlt"
 )

@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/veltylabs/editorial"
+	"webtyp.com/editorial"
 	"webtyp.com/router/backend/mock"
 )
 

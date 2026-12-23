@@ -1,4 +1,4 @@
-module github.com/veltylabs/editorial
+module webtyp.com/editorial
 
 go 1.27.4
 

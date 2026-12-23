@@ -1,7 +1,7 @@
 package ui
 
 import (
-	"github.com/veltylabs/editorial"
+	"webtyp.com/editorial"
 	"webtyp.com/icons/pencil"
 	"webtyp.com/lang"
 	"webtyp.com/model"

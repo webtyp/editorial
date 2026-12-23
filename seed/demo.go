@@ -1,8 +1,8 @@
 package seed
 
 import (
-	"github.com/veltylabs/editorial"
-	"github.com/veltylabs/editorial/ui"
+	"webtyp.com/editorial"
+	"webtyp.com/editorial/ui"
 	"webtyp.com/crud"
 	"webtyp.com/ddl"
 	"webtyp.com/orm"

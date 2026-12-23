@@ -6,7 +6,7 @@ import (
 	"webtyp.com/ddl"
 	"webtyp.com/model"
 
-	"github.com/veltylabs/editorial"
+	"webtyp.com/editorial"
 )
 
 // migrationModels son las tablas de este repo en orden de clave foránea: el orden en que Migrate las crea.

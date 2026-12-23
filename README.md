@@ -27,7 +27,7 @@ registrado en qué canales se publicó. Lo encuentras cuando una app necesita qu
 package main
 
 import (
-	"github.com/veltylabs/editorial"
+	"webtyp.com/editorial"
 	"webtyp.com/fmt"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"

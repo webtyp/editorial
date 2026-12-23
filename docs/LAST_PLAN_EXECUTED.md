@@ -8,7 +8,7 @@ REVIEWER: none
 > **Finish by yourself:** when the delivery check passes, commit, push and open the pull request. Never ask whether to
 > proceed or finalize — nobody answers, and a session that waits ends without your work.
 
-# Plan — `github.com/veltylabs/editorial`: bring the module to the current `crud`
+# Plan — `webtyp.com/editorial`: bring the module to the current `crud`
 
 Orchestrated from the owner's `EXECUTION_ORDER_MASTER_PLAN` (block E). **Do not start before the versions table below has no `{{` left** (it is filled when the framework release of «RECORD_SEARCH phase 2» is published).
 

@@ -55,7 +55,7 @@ Reference implementation (the pattern every module replicates): `github.com/velt
 
 ### Domain-specific notes
 
-- Module name: `editorial` (`github.com/veltylabs/editorial`).
+- Module name: `editorial` (`webtyp.com/editorial`).
 - Primary entities: `Post`, `PostTransition` (append-only audit log), `Publication` (multi-channel publication ledger).
 - State Machine enum: `StateDraft` (0), `StateInReview` (1), `StateChangesRequested` (2), `StateApproved` (3), `StatePublished` (4), `StateRetired` (5).
 - RBAC permissions: Review actions (`approve_post`, `request_changes`, `retire_post`) require resource `post_review`, distinct from standard content CRUD resource `post`.

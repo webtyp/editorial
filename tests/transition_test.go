@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/veltylabs/editorial"
+	"webtyp.com/editorial"
 	"webtyp.com/crud"
 	"webtyp.com/model"
 )
