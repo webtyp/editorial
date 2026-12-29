@@ -16,3 +16,4 @@
 | [TestViewPresenter](../tests/view_test.go) | el presentador de artículos se construye con el título y el buscador |
 | [TestItemsDeclaredOnFields](../tests/view_test.go) | los campos de etiqueta, descripción e insignia están declarados en el modelo |
 | [TestMigrate_CreatesTablesInForeignKeyOrder](../tests/migrate_test.go) | Migrate crea las tablas de este repo en orden de clave foránea |
+| [TestArticlesTemplate_DrawsCardsAndSubpages](../tests/section_template_test.go) | ArticlesTemplate dibuja tarjetas en la portada y emite subpáginas estáticas `/noticias/<slug>/index.html` con Markdown |
