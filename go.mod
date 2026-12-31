@@ -11,11 +11,11 @@ require (
 	webtyp.com/icons v0.0.74
 	webtyp.com/input v0.2.27
 	webtyp.com/lang v0.1.31
-	webtyp.com/layout v0.4.10
+	webtyp.com/layout v0.4.11
 	webtyp.com/markdowntext v0.1.3
 	webtyp.com/model v0.3.2
 	webtyp.com/orm v0.13.3
-	webtyp.com/publicsite v0.1.13
+	webtyp.com/publicsite v0.1.14
 	webtyp.com/router v0.5.34
 	webtyp.com/storage v0.3.1
 	webtyp.com/time v0.7.2
