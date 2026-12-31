@@ -15,7 +15,7 @@ require (
 	webtyp.com/markdowntext v0.1.5
 	webtyp.com/model v0.3.3
 	webtyp.com/orm v0.13.4
-	webtyp.com/publicsite v0.1.17
+	webtyp.com/publicsite v0.1.18
 	webtyp.com/router v0.5.35
 	webtyp.com/storage v0.3.2
 	webtyp.com/time v0.7.3
